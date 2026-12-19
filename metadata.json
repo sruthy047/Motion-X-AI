@@ -1,0 +1,6 @@
+{
+  "name": "MotionX AI – Fitness Arena",
+  "description": "Real-time AI-powered fitness motion gaming arena driven by MoveNet pose detection in the browser.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

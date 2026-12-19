@@ -1,0 +1,5 @@
+@import "tailwindcss";
+@import "./styles/global.css";
+@import "./styles/dashboard.css";
+@import "./styles/arena.css";
+@import "./styles/animations.css";

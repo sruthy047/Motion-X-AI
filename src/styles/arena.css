@@ -1,0 +1,79 @@
+.arena-viewport {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: #04070D;
+  border-radius: 1rem;
+  overflow: hidden;
+  border: 1px solid rgba(0, 255, 213, 0.28);
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.65), 0 0 40px rgba(0, 255, 213, 0.08);
+}
+
+.arena-corner {
+  position: absolute;
+  width: 28px;
+  height: 28px;
+  border-color: #00FFD5;
+  pointer-events: none;
+  z-index: 25;
+  opacity: 0.9;
+  filter: drop-shadow(0 0 6px rgba(0, 255, 213, 0.75));
+}
+
+.arena-corner-tl {
+  top: 12px;
+  left: 12px;
+  border-top: 2px solid #00FFD5;
+  border-left: 2px solid #00FFD5;
+}
+
+.arena-corner-tr {
+  top: 12px;
+  right: 12px;
+  border-top: 2px solid #00FFD5;
+  border-right: 2px solid #00FFD5;
+}
+
+.arena-corner-bl {
+  bottom: 12px;
+  left: 12px;
+  border-bottom: 2px solid #00FFD5;
+  border-left: 2px solid #00FFD5;
+}
+
+.arena-corner-br {
+  bottom: 12px;
+  right: 12px;
+  border-bottom: 2px solid #00FFD5;
+  border-right: 2px solid #00FFD5;
+}
+
+.arena-scanline {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent 0%, rgba(0, 255, 213, 0.85) 50%, transparent 100%);
+  box-shadow: 0 0 18px rgba(0, 255, 213, 0.7);
+  pointer-events: none;
+  z-index: 18;
+  opacity: 0.45;
+}
+
+.hud-surface {
+  background: rgba(6, 11, 20, 0.78);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(0, 255, 213, 0.18);
+}
+
+.video-mirrored {
+  transform: scaleX(-1);
+}
+
+@media (max-width: 768px) {
+  .arena-viewport {
+    aspect-ratio: 4 / 3;
+    border-radius: 0.75rem;
+  }
+}
